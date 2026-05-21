@@ -6,7 +6,7 @@
 /*   By: lpozo-mo <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/17 02:28:25 by lpozo-mo          #+#    #+#             */
-/*   Updated: 2026/05/17 03:36:52 by lpozo-mo         ###   ########.fr       */
+/*   Updated: 2026/05/21 18:42:09 by lpozo-mo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,7 +20,7 @@ int	ft_putchar(char c)
 
 int	ft_putstr(char *s)
 {
-	int	 i;
+	int	i;
 
 	if (s == NULL)
 		return (ft_putstr("(null)"));
@@ -41,7 +41,7 @@ int	ft_putnbr(int n)
 	if (n == -2147483648)
 	{
 		counter += ft_putstr("-2147483648");
-		return (counter);	
+		return (counter);
 	}
 	if (n < 0)
 	{
@@ -68,7 +68,7 @@ int	ft_putunsigned(unsigned int n)
 int	ft_puthex(unsigned long n, char mayus)
 {
 	char	*digits;
-	int	counter;
+	int		counter;
 
 	if (mayus)
 		digits = "0123456789ABCDEF";
@@ -88,7 +88,7 @@ int	ft_putptr(void *ptr)
 	counter = 0;
 	if (ptr == NULL)
 	{
-		counter += ft_putstr("(NULL)");
+		counter += ft_putstr("(nil)");
 		return (counter);
 	}
 	counter += ft_putstr("0x");
