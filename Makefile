@@ -15,7 +15,7 @@ CC	= cc
 FLAGS	= -Wall -Werror -Wextra
 
 SRCS	= ft_printf.c \
-	 ft_utils.c
+	 ft_utils.c ft_utils_hexa.c
 
 OBJS	= $(SRCS:.c=.o)
 
