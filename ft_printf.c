@@ -6,7 +6,7 @@
 /*   By: lpozo-mo <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/17 00:36:48 by lpozo-mo          #+#    #+#             */
-/*   Updated: 2026/05/21 18:48:09 by lpozo-mo         ###   ########.fr       */
+/*   Updated: 2026/06/07 21:48:47 by lpozo-mo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,8 +35,8 @@ static int	tomar_argumento(int i, char const *formato, va_list args)
 
 int	ft_printf(char const *formato, ...)
 {
-	int		i;
-	int		counter;
+	int			i;
+	int			counter;
 	va_list		args;
 
 	va_start(args, formato);
